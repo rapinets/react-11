@@ -1,0 +1,22 @@
+export const products = [
+  { id: 1, title: 'Apple', price: 25 },
+  { id: 2, title: 'Milk', price: 40 },
+  { id: 3, title: 'Bread', price: 18 },
+  { id: 4, title: 'Apple', price: 30 },
+  { id: 5, title: 'Cheese', price: 120 },
+  { id: 6, title: 'Milk', price: 42 },
+  { id: 7, title: 'Coffee', price: 150 },
+  { id: 8, title: 'Tea', price: 90 },
+  { id: 9, title: 'Bread', price: 20 },
+  { id: 10, title: 'Apple', price: 28 },
+  { id: 11, title: 'Chocolate', price: 70 },
+  { id: 12, title: 'Cookies', price: 55 },
+  { id: 13, title: 'Apple', price: 27 },
+  { id: 14, title: 'Milk', price: 39 },
+  { id: 15, title: 'Cheese', price: 130 },
+  { id: 16, title: 'Tea', price: 95 },
+  { id: 17, title: 'Coffee', price: 145 },
+  { id: 18, title: 'Cookies', price: 50 },
+  { id: 19, title: 'Bread', price: 19 },
+  { id: 20, title: 'Chocolate', price: 75 }
+]

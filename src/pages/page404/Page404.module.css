@@ -1,0 +1,15 @@
+.main_block {
+  display: flex;
+  align-items: flex-end;
+  padding: 1.9rem;
+  width: 100%;
+  height: 100vh;
+  background: url('../../assets/img/2153483.jpg') center / 100% 100% no-repeat;
+}
+
+.btn_block {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #000;
+}
